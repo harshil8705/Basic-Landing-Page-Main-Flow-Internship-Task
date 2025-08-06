@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+</head>
+<body>
+
+  <!-- Header with Logo and Navigation -->
+  <header>
+    <div class="logo">MyBrand</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Features</a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Feature 1</a></li>
+            <li><a href="#">Feature 2</a></li>
+            <li><a href="#">Feature 3</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Service A</a></li>
+            <li><a href="#">Service B</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content" data-aos="fade-up">
+      <h1>Welcome to MyBrand</h1>
+      <p>Your one-stop solution for modern web services.</p>
+      <a href="#" class="cta-button">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Our Key Features</h2>
+    <div class="feature-cards">
+      <div class="card" data-aos="zoom-in" data-aos-delay="100">
+        <h3>Fast Performance</h3>
+        <p>Experience blazing fast loading speeds.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive Design</h3>
+        <p>Looks perfect on all devices — big or small.</p>
+      </div>
+      <div class="card">
+        <h3>Easy Integration</h3>
+        <p>Connect seamlessly with your favorite tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+  <h2 data-aos="fade-right">Get in Touch</h2>
+  <form action="#" method="POST" data-aos="fade-up" onsubmit="event.preventDefault(); alert('Message sent! (Demo only)')">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit" class="cta-button">Send Message</button>
+  </form>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyBrand. All rights reserved.</p>
+    <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true
+      });
+    </script>
+
+</body>
+</html>
